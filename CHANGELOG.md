@@ -1,4 +1,12 @@
 ## CHANGELOG
+### 1.15.0 *[10 Dec 2026]*
+- Maintenance
+    - Use HyperSnapSDK `6.12.0`
+        - Enhancements
+            - Add support for iPhone Duo (closed, open and half-open postures)
+        - Bug Fixes
+            - Fix alert text constraint issues
+            - Fix doc capture text config missing, and add support for the `docCapture_docNotFound` key
 ### 1.14.0 *[30 Nov 2026]*
 - Update default bundled webCore version to `11.7.0`
 - Maintenance
