@@ -1,5 +1,6 @@
 ## CHANGELOG
 ### 1.15.0 *[10 Dec 2026]*
+- Add support for iPhone Duo screens
 - Maintenance
     - Use HyperSnapSDK `6.12.0`
         - Enhancements
