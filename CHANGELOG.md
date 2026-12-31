@@ -1,4 +1,12 @@
 ## CHANGELOG
+### 1.15.1 *[31 Dec 2026]*
+- Fix crash after microphone/camera permission is allowed in web flows
+- Maintenance
+    - Use HVCrashGuard `2.1.1`
+    - Use HyperSnapSDK `6.12.1`
+        - Bug Fixes
+            - Fix the camera preview rotation on the iPhone Duo inner display
+            - Fix a crash in jailbreak detection when a loaded library has no name
 ### 1.15.0 *[10 Dec 2026]*
 - Add support for iPhone Duo screens
 - Maintenance

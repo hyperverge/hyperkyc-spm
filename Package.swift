@@ -17,20 +17,20 @@ let package = Package(
         // HyperSnapSDK dependency
         .package(
             url: "https://github.com/hyperverge/hypersnapsdk-spm",
-            exact: "6.12.0"
+            exact: "6.12.1"
         ),
         // CrashGuard dependency
         .package(
             url: "https://github.com/hyperverge/HVCrashGuard",
-            exact: "2.1.0"
+            exact: "2.1.1"
         )
     ],
     targets: [
         //  Binary target
         .binaryTarget(
             name: "HyperKYCBinary",
-            url:  "https://hvsdk.s3.amazonaws.com/ios/release/hyperkyc/1.15.0/HyperKYC.xcframework.zip",
-            checksum: "cc686a213b6b761c8007245d9dbf60d87f6d3da949b0b74c358d864d3c4a5f65"
+            url:  "https://hvsdk.s3.amazonaws.com/ios/release/hyperkyc/1.15.1/HyperKYC.xcframework.zip",
+            checksum: "89c7de4e633d6f853729b941838b6eb387932e57880f2323090a771846e22a69"
         ),
     
         .target(
